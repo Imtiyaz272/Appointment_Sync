@@ -1,0 +1,4 @@
+[PASS] http://localhost:3000/login
+[PASS] http://localhost:3000/dashboard/student/book
+[PASS] http://localhost:3000/dashboard/student/messages
+[PASS] http://localhost:3000/dashboard/student/settings

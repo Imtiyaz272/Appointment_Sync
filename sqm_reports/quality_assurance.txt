@@ -1,0 +1,2 @@
+❌ Missing script: test_student_ai_message.py
+❌ Missing script: test_faculty_availability.py
